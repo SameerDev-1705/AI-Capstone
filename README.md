@@ -1,18 +1,13 @@
 # AI Capstone
 
-This repository contains my capstone project.
+An AI-assisted web application built as my capstone project. [Briefly state what it does — e.g., "helps users ___ by ___".]
 
 ## Stack
 
-- React
+- React (Vite)
+- TypeScript
 - Node.js
-- Git
-- GitHub
 
 ## Goal
 
-Build an AI-assisted web application.
-## Installation
-
-npm install
-npm start
+Build a production-ready web app that demonstrates [specific skill or outcome — e.g., full-stack development, AI integration, and clean UI/UX].
