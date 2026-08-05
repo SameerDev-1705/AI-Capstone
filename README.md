@@ -12,3 +12,7 @@ This repository contains my capstone project.
 ## Goal
 
 Build an AI-assisted web application.
+## Installation
+
+npm install
+npm start
