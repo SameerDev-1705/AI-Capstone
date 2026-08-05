@@ -1,0 +1,48 @@
+# Cursor Rules & Project Guidelines
+
+This file outlines the stack, coding guidelines, styling conventions, and developer workflows for this repository.
+
+## 1. Technology Stack
+- **Frontend Framework**: React (Vite)
+- **Programming Language**: TypeScript / JavaScript
+- **Styling**: Vanilla CSS (highly modular) / Tailwind CSS (if specified)
+- **Backend/API (if applicable)**: Node.js (Express / Fastify)
+- **Testing**: Vitest / Jest
+
+---
+
+## 2. Code Quality & Standards
+- Keep components small, modular, and reusable.
+- Follow **TypeScript strictly**: avoid `any`, define explicit interfaces/types for props and API responses.
+- Use functional components with hooks rather than class-based components.
+- Prefer declarative code over imperative code.
+
+---
+
+## 3. Styling Guidelines
+- Maintain a clean, modern design system with a cohesive color palette (HSL preferred).
+- Avoid inline styling. Use CSS variables defined in a global file (e.g., `index.css` or `variables.css`).
+- Use class-based styling or CSS Modules to prevent namespace collisions.
+
+---
+
+## 4. Git Conventions
+- All commits must follow the **Conventional Commits 1.0.0** specification.
+- Structure commits as: `<type>(<optional scope>): <description>`
+- Supported types:
+  - `feat`: A new feature
+  - `fix`: A bug fix
+  - `docs`: Documentation-only changes
+  - `style`: Formatting, missing semi-colons, white-space, etc. (no production code changes)
+  - `refactor`: Code changes that neither fix a bug nor add a feature
+  - `test`: Adding or correcting tests
+  - `chore`: Build process, auxiliary tools, or package updates
+
+---
+
+## 5. Development Workflow Commands
+- Install dependencies: `npm install`
+- Start dev server: `npm run dev`
+- Build production version: `npm run build`
+- Run linting: `npm run lint`
+- Run tests: `npm test`
