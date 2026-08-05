@@ -46,3 +46,8 @@ This file outlines the stack, coding guidelines, styling conventions, and develo
 - Build production version: `npm run build`
 - Run linting: `npm run lint`
 - Run tests: `npm test`
+Folder Structure
+
+src/
+components/
+pages/
